@@ -41,7 +41,8 @@ ADDS:n asetukset ovat seuraavat:
 
 --- powershell
 
---- #
+---
+#
 # Windows PowerShell script for AD DS Deployment
 #
 
