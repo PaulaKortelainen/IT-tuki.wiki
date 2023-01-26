@@ -34,7 +34,7 @@ System type	64-bit operating system, x64-based processor
 Kone on metsän ensimmäinen kontrolleri. Siinä on seuraavat roolit
 
 1. Active Directory Domain Services
-2. Domain Name Sewrvices
+2. Domain Name Services
 
 ADDS:n asetukset ovat seuraavat:
 
@@ -51,8 +51,8 @@ Install-ADDSForest `
 -CreateDnsDelegation:$false `
 -DatabasePath "C:\Windows\NTDS" `
 -DomainMode "WinThreshold" `
--DomainName "systemmaintenance.intra" `
--DomainNetbiosName "SYSTEMMAINTENAN" `
+-DomainName "sysmaintenance.intra" `
+-DomainNetbiosName "SYSMAINTENANCE" `
 -ForestMode "WinThreshold" `
 -InstallDns:$true `
 -LogPath "C:\Windows\NTDS" `
@@ -60,4 +60,14 @@ Install-ADDSForest `
 -SysvolPath "C:\Windows\SYSVOL" `
 -Force:$true
 ```
+AD:n palautuksen salasana: Q2werty
+
 AD-asennus luo myös DNS-palvelimen siihen lisätään **forwarder** asetukset luokan DNS-palvelimiin
+
+Forwarder-palvelimina toimivat Rasekon sisäiset DNS-palvelimet: 10.06.0.3 ja 10.66.0.2
+
+Manuaalisesti rekisteröidyt osoitteet:
+| DNS-Nimi   | IP-Osoite      |
+| JTAD-1     | 192.168.192.10 |
+| JTAD-2     | 192.168.192.11 |
+| linuxtesti | 
