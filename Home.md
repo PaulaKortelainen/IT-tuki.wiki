@@ -94,13 +94,8 @@ sääntö, joka sallii liikenteen TCP-porttiin 5432 kaikista IP-osoitteista.
 
 Yhteyksien sallimiseksi `pg_hba.conf` tiedostoon lisättiin sääntö:
 
-``` 
-![image](https://user-images.githubusercontent.com/115140923/214818682-f1559f5b-df46-4e94-9ed4-c78195d19ea3.png)
 
 ```
-
-```
-# Allow connections from local area network
+Allow connections from local area network
 host	all		all		192.168.192.0/24	scram-sha-256
-
 ```
