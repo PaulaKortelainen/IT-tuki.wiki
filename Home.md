@@ -87,4 +87,4 @@ Manuaalisesti rekisteröidyt osoitteet:
 * PostGIS-laajennus
 * Ajurit: JDBC, ODBC 64 b sekä .net
 
-Palvelua varten DNS-palvelimelle luotiin aliastietue ` postgresgl.sysmaintenance.intra `.
+Palvelua varten DNS-palvelimelle luotiin aliastietue `postgresgl.sysmaintenance.intra.`
