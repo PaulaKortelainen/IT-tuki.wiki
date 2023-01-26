@@ -5,7 +5,7 @@ Palvelimet on toteutettu virtualisoituna **VMWare**-alustalle. Sen rakenne on se
 
 ![JTVerkko drawio](https://user-images.githubusercontent.com/115140923/212892629-44dddca1-f59b-403f-8f30-345a060967e1.png)
 
-# # JTAD1
+## JTAD1
 
 Järjestelmän ensimmäinen hakemistopalvelin on nimeltään _jtad1.sysmaintenance.intra_ ja sillä on kiinteä ip-osoite *192.168.196.10* .
 
@@ -29,7 +29,7 @@ Device ID	218211F6-E347-4415-9230-F2810133F766
 Product ID	00454-10000-00001-AA205
 System type	64-bit operating system, x64-based processor
 
-# # # Asennetut roolit
+### Asennetut roolit
 
 Kone on metsän ensimmäinen kontrolleri. Siinä on seuraavat roolit
 
@@ -39,9 +39,7 @@ Kone on metsän ensimmäinen kontrolleri. Siinä on seuraavat roolit
 ADDS:n asetukset ovat seuraavat:
 
 
---- powershell
-
----
+``` powershell
 #
 # Windows PowerShell script for AD DS Deployment
 #
