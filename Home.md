@@ -88,3 +88,14 @@ Manuaalisesti rekisteröidyt osoitteet:
 * Ajurit: JDBC, ODBC 64 b sekä .net
 
 Palvelua varten DNS-palvelimelle luotiin aliastietue `postgresgl.sysmaintenance.intra.`
+
+Palvelimeen sallitaan liikenne kaikista verkon `192.168.192.0/24` osoitteista. Windows-palomuuriin on tehty 
+sääntö, joka sallii liikenteen TCP-porttiin 5432 kaikista IP-osoitteista.
+
+Yhteyksien sallimiseksi `pg_hba.conf` tiedostoon lisättiin sääntö:
+
+``` 
+![image](https://user-images.githubusercontent.com/115140923/214818682-f1559f5b-df46-4e94-9ed4-c78195d19ea3.png)
+
+```
+
