@@ -99,3 +99,7 @@ Yhteyksien sallimiseksi `pg_hba.conf` tiedostoon lisättiin sääntö:
 
 ```
 
+```
+![image](https://user-images.githubusercontent.com/115140923/214819259-7bb7331f-3906-4c20-affa-9c37697db37f.png)
+
+```
