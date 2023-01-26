@@ -100,6 +100,7 @@ Yhteyksien sallimiseksi `pg_hba.conf` tiedostoon lisättiin sääntö:
 ```
 
 ```
-![image](https://user-images.githubusercontent.com/115140923/214819259-7bb7331f-3906-4c20-affa-9c37697db37f.png)
+# Allow connections from local area network
+host	all		all		192.168.192.0/24	scram-sha-256
 
 ```
