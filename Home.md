@@ -73,3 +73,18 @@ Manuaalisesti rekisteröidyt osoitteet:
 | JTAD-1     | 192.168.192.10 |
 | JTAD-2     | 192.168.192.11 |
 | linuxtesti | 
+
+# PostgreSQL-tietokantapalvelin
+**ADMINWS**-koneeseen on asennettu PostgreSQL 15 **EDB**-jakeluna. Palvelimeen tehtiin seuraavat asetukset:
+
+* Datahakemisto C:\Program Files\PostgreSQL\15\data
+* Windows-palvelutunnus postgres
+* Pääkäyttäjä postgres
+* Salasana Q2werty
+* TCP-portti 5432
+* PGBouncher-portti 6432
+* PGagentti
+* PostGIS-laajennus
+* Ajurit: JDBC, ODBC 64 b sekä .net
+
+Palvelua varten DNS-palvelimelle luotiin aliastietue `postgresgl.sysmaintenance.intra`.
