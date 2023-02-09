@@ -1,7 +1,7 @@
 # Asennushakemistot ja perusasetukset
 
-Palvelimena käytetään versiota 14 **apt** repositoriosta. Asennus suoritetaan komennolla
-"apt-get install postgresql-14"
+Palvelimena käytetään versiota 15 **apt** respositoriota. Asennus suoritetaan komennolla
+skriptin avulla, joka löytyy postgresql sivun kautta.
 
 Seuraavassa koodikatkelmassa on keskeiset oletusasetukset
 
