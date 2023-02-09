@@ -23,9 +23,12 @@ Tiedostoon lisätään kaikkille käyttäjille pääsy kaikkiin tietokantoihin p
 Tietokannan pääkäyttäjä luotiin tili ''pgadministrator'' **psql**-komennolla. Komennon suoritus edellyttää impersonointia 'postges'
 käyttäjäksi: "sudo -i -u postgres". Tämän jälkeen käynnistetään komentopohjainen sql-tulkki komennolla "psql" Uusi käyttäjätunnus on luotava versio 14:n tukemalla tavalla: "CREATE ROLE pgadministrator PASSWORD 'Q2werty' SUPERUSER INHERIT LOGIN;" Käyttäjänluonnin onnistumisen voi tarkistaa komennolla "\du".
 
+## Paikkatietolaajennus 
+Paikkatietojen käsittelyä varten 
+
 ## Palomuuriasetukset 
 
-Graafinen palomuurin hallintaohjelma ei välttämättä tee liikenteen sallivaa sääntöä oikein. Säännön voi tehdä terminaalista komennolla: "sudo ufw allow from 192.168.192.0/24 to any port 5432/tcp". Terminaalista tehtyjä sääntöjä ei voi muokata graafisesta käyttöliittymästä.
+Graafinen palomuurin hallintaohjelma ei välttämättä tee liikenteen sallivaa sääntöä oikein. Säännön voi tehdä terminaalista komennolla: "sudo ufw allow from 192.168.192.0/24 to any port 10000". Terminaalista tehtyjä sääntöjä ei voi muokata graafisesta käyttöliittymästä (Gufw).
 
 # Webmin-hallinta
 Palveluiden ja käyttäjien hallintaa varten koneeseen on asennettu **Webmin**-hallintasovellus. Asennus on tehty seuraavan ohjeen mukaisesti:
