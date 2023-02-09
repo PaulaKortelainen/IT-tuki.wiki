@@ -3,7 +3,7 @@
 Palvelimet on toteutettu virtualisoituna **VMWare**-alustalle. Sen rakenne on seuraava:
 
 
-![JTVerkko drawio](https://user-images.githubusercontent.com/115140923/212892629-44dddca1-f59b-403f-8f30-345a060967e1.png)
+![Verkkokaavio](https://github.com/PaulaKortelainen/IT-tuki/blob/main/docs/Pictures/JTVerkko.drawio.png)
 
 ## JTAD1
 
