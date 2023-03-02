@@ -97,3 +97,13 @@ Yhteyksien sallimiseksi `pg_hba.conf` tiedostoon lisättiin sääntö:
 Allow connections from local area network
 host	all		all		192.168.192.0/24	scram-sha-256
 ```
+
+## Taustapalvelimet
+Kuormituksen tasausta varten luotiin 2 kpl Apache 2 -webpalvelimia. Ensimmäisessä palvelimessa käyttöjärjestelmänä on Debian 11 ja toisessa Linux Mint 21 Vanessa. Apache 2 -palvelinten konfiguraatiotiedostojen ja www root -hakemistojen polut ilmenevät seuraavasta taulukosta:
+
+| Palvelin | Hakemisto tai tiedosto | Polku |
+|---|---|---|
+www1 | www root | var/www/html
+www1 | apache2.conf | /etc/apache2/apache2
+www2 | www root | var/www/html
+www2 | 
