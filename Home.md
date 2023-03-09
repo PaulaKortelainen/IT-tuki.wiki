@@ -107,3 +107,27 @@ www1 | www root | var/www/html
 www1 | apache2.conf | /etc/apache2/apache2
 www2 | www root | var/www/html
 www2 | 
+
+# Java-pohjaiset web-palvelut
+Apache on luonut Java sovelluksia tukevan Tomcat web-palvelimen. 
+
+## Tomcat
+Paikkatietojen jakamiseen ja karttojen katseluun käytetään usein GeoServer-palvelinta. Sen voi asentaa suoraan tai lisätä sen Tomcat sovelluksena. Seuraavassa esimerkissä on asennusohje Tomcat 9 palvelimeeen. Alkuperäinen ohje on ladattavissa osoitteesta.
+
+<role rolename="admin"/>
+<role rolename="admin-gui"/>
+<role rolename="manager"/>
+<role rolename="manager-gui"/>
+
+<user username="mikav" password="Q2werty" roles="admin.admin-gui,manager,manager-gui"/>
+
+Asetusten tekemisen jälkeen konfiguraatio ladataan uudella komennolla: sudo systemctl restart tomcat9 .
+Tässä versiossa pääkäyttösivujen komponentit asennetaan erikseen komennolla: sudo apt install tomcat9-admin
+Tämän jälkeen voi avata hallintaistunnon osoitteesta: `localhost:8080/manager/html`.
+
+## Geoserver
+Geoserver on Java-servelet-pohjainen palvelin erilaisten karttojen tallentamiseen web-pohjaiseen esittämiseen. Sen voi ladata **var**-tiedostona
+osoitteesta https://geoserver.org/release/maintain/ ja purkaa Tomcat-palvelimeen `/var/lib/tomcat9/webapps` -hakemistoon. Tiedosto tulee **zip**-pakattuna, koska sitä käytetään myös Windows-pohjaisissa Tomcat-palvelimissa. Debianissa ei ole vakiona `unzip`-sovellusta, vaan se on ensin asennettava komennolla `sudo apt install unzip`. Purkaminen pitää suorittaa pääkäyttöoikeuksin: `sudo unzip geoserver-2.21.4.war.zip *.war -d
+/var/lib/tomcat9/webapps`. 
+
+Tämä saattaa kestää jonkin aikaa. Sovellus voidaan avata osoitteesta `localhost:8080/geoserver`
