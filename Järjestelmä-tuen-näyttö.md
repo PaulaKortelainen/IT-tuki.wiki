@@ -1,7 +1,8 @@
 # Asensin Linux Ubuntu tietokoneen
 Asensin ensin PostGRESQL:n komentokehoitteilla Ubuntu käyttöjärjestelmään
 
-```sudo apt update
+```
+sudo apt update
 
 sudo apt install postgresql postgresql-contrib
 
@@ -41,30 +42,42 @@ sudo -u admin psql
 
 psql -d postgres
 
-\conninfo ```
+\conninfo 
+
+```
 
 Seuraavaksi asensin PostGIS:n komentokehoitteilla Ubuntuun myös
 
 # Päivitetään järjestelmä
 
-```sudo apt update
-sudo apt -y upgrade```
+```
+sudo apt update
+sudo apt -y upgrade
+
+```
 
 # Uudelleen käynnistys on tarpeen
 
-```sudo reboot```
+```
+sudo reboot
+
+```
 
 # Lisää PostgreSQL repositorioksi
 
-```sudo apt -y install gnupg2
+```
+sudo apt -y install gnupg2
 wget --quiet -O - https://www.postgresql.org/media/keys/ACCC4CF8.asc | sudo apt-key add -
 
 
-echo "deb http://apt.postgresql.org/pub/repos/apt/ `lsb_release -cs`-pgdg main" |sudo tee  /etc/apt/sources.list.d/pgdg.list```
+echo "deb http://apt.postgresql.org/pub/repos/apt/ `lsb_release -cs`-pgdg main" |sudo tee  /etc/apt/sources.list.d/pgdg.list
+
+```
 
 # Asennetaan PostGIS Ubuntuun
 
-```sudo apt update
+```
+sudo apt update
 sudo apt install postgis postgresql-12-postgis-3
 
 sudo -i -u postgres
@@ -83,7 +96,8 @@ postgis_db=# SELECT PostGIS_version();
             postgis_version            
 ---------------------------------------
  3.5 USE_GEOS=1 USE_PROJ=1 USE_STATS=1
-(1 row)```
+(1 row)
+```
 
 
 # Tämän jälkeen asensin Windows 10 työaseman 
