@@ -98,6 +98,8 @@ Type "help" for help.
 postgis_db=# CREATE EXTENSION postgis;
 CREATE EXTENSION
 
+GRANT ALL PRIVILIGES TO Mansikka PASSWORD Q2werty
+
 postgis_db=# SELECT PostGIS_version();
             postgis_version            
 ---------------------------------------
