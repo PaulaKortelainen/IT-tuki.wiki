@@ -82,9 +82,31 @@ Muunna kaikki verkkokortit
 
 # Asennetaan PostGIS Ubuntuun
 
+## Päivitä käyttöjärjestelmä
+
 ```
 sudo apt update
 sudo apt install postgis postgresql-12-postgis-3
+
+```
+
+## Käynnistä uudelleen
+
+```
+sudo reboot
+
+```
+
+# Lisää PostgreSQL repositorioksi
+
+```
+sudo apt -y install gnupg2
+wget --quiet -O - https://www.postgresql.org/media/keys/ACCC4CF8.asc | sudo apt-key add -
+
+echo "deb http://apt.postgresql.org/pub/repos/apt/ `lsb_release -cs`-pgdg main" |sudo tee  /etc/apt/sources.list.d/pgdg.list
+
+```
+# Asenna PostGIS Ubuntuun
 
 sudo -i -u postgres
 
@@ -98,7 +120,7 @@ Type "help" for help.
 postgis_db=# CREATE EXTENSION postgis;
 CREATE EXTENSION
 
-GRANT ALL PRIVILIGES TO Mansikka PASSWORD Q2werty
+GRANT ALL PRIVILIGES ON DATABASE TO Mansikka 
 
 postgis_db=# SELECT PostGIS_version();
             postgis_version            
